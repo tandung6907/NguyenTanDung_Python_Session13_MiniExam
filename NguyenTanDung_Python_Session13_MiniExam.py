@@ -8,7 +8,8 @@ while True:
     print("\n2. Hiển thị danh sách xe trong bãi")
     print("\n3. Tìm kiếm xe theo mã (id)")
     print("\n4. Xóa xe khỏi bãi (khi xe đi ra)")
-    print("\n5. Thoát chương trình")
+    print("\n5. Thoát chương trình\n")
+    print("=" * 50)
 
     try:
         choice = int(input("\nNhập vào lựa chọn của bạn: "))
